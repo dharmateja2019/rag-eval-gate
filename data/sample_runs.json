@@ -1,0 +1,10 @@
+{"run_id": "r01", "prompt_version": "v1", "status": "ok", "latency_ms": 410, "tool_calls": [{"name": "lookup_order"}]}
+{"run_id": "r02", "prompt_version": "v1", "status": "ok", "latency_ms": 520, "tool_calls": [{"name": "lookup_order"}, {"name": "check_refund_policy"}]}
+{"run_id": "r03", "prompt_version": "v1", "status": "error", "latency_ms": 3000, "tool_calls": []}
+{"run_id": "r04", "prompt_version": "v1", "status": "ok", "latency_ms": 480, "tool_calls": [{"name": "create_ticket"}]}
+{"run_id": "r05", "prompt_version": "v1", "status": "ok", "latency_ms": 610, "tool_calls": []}
+{"run_id": "r06", "prompt_version": "v2", "status": "ok", "latency_ms": 350, "tool_calls": [{"name": "lookup_order"}]}
+{"run_id": "r07", "prompt_version": "v2", "status": "ok", "latency_ms": 390, "tool_calls": [{"name": "lookup_order"}]}
+{"run_id": "r08", "prompt_version": "v2", "status": "timeout", "latency_ms": 5000, "tool_calls": []}
+{"run_id": "r09", "prompt_version": "v2", "status": "ok", "latency_ms": 420, "tool_calls": [{"name": "check_refund_policy"}]}
+{"run_id": "r10", "prompt_version": "v2", "status": "ok", "latency_ms": 700, "tool_calls": [{"name": "create_ticket"}]}
